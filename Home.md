@@ -1,6 +1,4 @@
-Welcome to the catalyst wiki!
+Welcome to the Catalyst wiki!
 
-06/07/2018
-- Linux Build successful!
-- Seed node configuration is in process
-- Still need to configure genesis block hex
+Catalyst is an experimental cryptocurrency and payment system based on the work of the CryptoNote/Bytecoin blockchain infrastructures. 
+
